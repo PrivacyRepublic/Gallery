@@ -1,5 +1,9 @@
 # Gallery for Android
 
+**Looking for a gallery app for Google Pixel, Motorola, or another Android phone?** Privacy Republic Gallery lets you browse and organize local photos and videos, edit media, and keep selected files in an encrypted SafeBox. It can be used alongside your existing gallery or Google Photos.
+
+[Download the latest Android APK](https://github.com/PrivacyRepublic/Gallery/releases/latest) · [Device requirements](#requirements)
+
 **A private photo gallery, video player, album organizer, editor, and encrypted vault.** Published by Privacy Republic.
 
 [![Latest release](https://img.shields.io/github/v/release/PrivacyRepublic/Gallery?label=latest%20release)](https://github.com/PrivacyRepublic/Gallery/releases/latest)
